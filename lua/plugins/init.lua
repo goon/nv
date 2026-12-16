@@ -1,0 +1,6 @@
+require("plugins.format")
+require("plugins.lsp")
+require("plugins.mini")
+require("plugins.treesitter")
+require("plugins.markdown")
+require("plugins.whichkey")
