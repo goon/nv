@@ -90,6 +90,20 @@
           config = lib.mkIf cfg.enable {
             home.packages = [ neovim ];
             xdg.configFile."nvim".source = self;
+
+            xdg.desktopEntries."org.neovim.nvim" = {
+              name = "Neovim";
+              genericName = "Text Editor";
+              exec = "nvim %F";
+              terminal = true;
+              icon = "nvim";
+              categories = [
+                "Utility"
+                "TextEditor"
+                "Development"
+                "ConsoleOnly"
+              ];
+            };
           };
         };
     };
