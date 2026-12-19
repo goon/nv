@@ -80,11 +80,11 @@
           ...
         }:
         let
-          cfg = config.nv;
+          cfg = config.nvimcfg;
         in
         {
-          options.nv = {
-            enable = lib.mkEnableOption "nv neovim configuration";
+          options.nvimcfg = {
+            enable = lib.mkEnableOption "nvimcfg neovim configuration";
           };
 
           config = lib.mkIf cfg.enable {
